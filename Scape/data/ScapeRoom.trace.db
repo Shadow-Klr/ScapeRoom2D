@@ -1,0 +1,677 @@
+2025-05-26 16:42:20.270808+02:00 jdbc[4]: exception
+org.h2.jdbc.JdbcSQLNonTransientException: No hay datos disponibles.
+No data is available [2000-232]
+2025-05-26 16:43:22.119879+02:00 jdbc[3]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Tabla "USUARIOS" ya existe
+Table "USUARIOS" already exists; SQL statement:
+ CREATE TABLE usuarios (
+     id_usuario INT AUTO_INCREMENT PRIMARY KEY,
+     nick VARCHAR(100) UNIQUE NOT NULL
+ ) [42101-232]
+2025-05-26 16:44:06.876025+02:00 jdbc[3]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Tabla "USUARIOS" ya existe
+Table "USUARIOS" already exists; SQL statement:
+ CREATE TABLE usuarios (
+     id_usuario INT AUTO_INCREMENT PRIMARY KEY,
+     nick VARCHAR(100) UNIQUE NOT NULL
+ ) [42101-232]
+2025-05-26 16:44:36.301612+02:00 jdbc[3]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Tabla "USUARIOS" ya existe
+Table "USUARIOS" already exists; SQL statement:
+ CREATE TABLE usuarios (
+     id_usuario INT AUTO_INCREMENT PRIMARY KEY,
+     nick VARCHAR(100) UNIQUE NOT NULL
+ ) [42101-232]
+2025-05-26 16:44:52.335617+02:00 jdbc[3]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Tabla "USUARIOS" ya existe
+Table "USUARIOS" already exists; SQL statement:
+ CREATE TABLE usuarios (
+     id_usuario INT AUTO_INCREMENT PRIMARY KEY,
+     nick VARCHAR(100) UNIQUE NOT NULL
+ ) [42101-232]
+2025-05-26 16:45:14.399132+02:00 jdbc[3]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Tabla "USUARIOS" ya existe
+Table "USUARIOS" already exists; SQL statement:
+ CREATE TABLE usuarios (
+     id_usuario INT AUTO_INCREMENT PRIMARY KEY,
+     nick VARCHAR(100) UNIQUE NOT NULL
+ ) [42101-232]
+2025-05-26 16:47:16.858148+02:00 jdbc[3]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Tabla "USUARIOS" ya existe
+Table "USUARIOS" already exists; SQL statement:
+ CREATE TABLE usuarios (
+     id_usuario INT AUTO_INCREMENT PRIMARY KEY,
+     nick VARCHAR(100) UNIQUE NOT NULL
+ ) [42101-232]
+2025-05-26 23:06:45.085187+02:00 jdbc[3]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Tabla "USUARIOS" ya existe
+Table "USUARIOS" already exists; SQL statement:
+ CREATE TABLE usuarios (
+     id_usuario INT AUTO_INCREMENT PRIMARY KEY,
+     nick VARCHAR(100) UNIQUE NOT NULL
+ ) [42101-232]
+2025-05-26 23:07:24.360905+02:00 jdbc[3]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Tabla "USUARIOS" ya existe
+Table "USUARIOS" already exists; SQL statement:
+ CREATE TABLE usuarios (
+     id_usuario INT AUTO_INCREMENT PRIMARY KEY,
+     nick VARCHAR(100) UNIQUE NOT NULL
+ ) [42101-232]
+2025-05-26 23:10:08.184734+02:00 jdbc[3]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Tabla "USUARIOS" ya existe
+Table "USUARIOS" already exists; SQL statement:
+ CREATE TABLE usuarios (
+     id_usuario INT AUTO_INCREMENT PRIMARY KEY,
+     nick VARCHAR(100) UNIQUE NOT NULL
+ ) [42101-232]
+2025-05-26 23:10:16.020272+02:00 jdbc[3]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Tabla "USUARIOS" ya existe
+Table "USUARIOS" already exists; SQL statement:
+ CREATE TABLE usuarios (
+     id_usuario INT AUTO_INCREMENT PRIMARY KEY,
+     nick VARCHAR(100) UNIQUE NOT NULL
+ ) [42101-232]
+2025-05-26 23:10:25.006131+02:00 jdbc[3]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Tabla "USUARIOS" ya existe
+Table "USUARIOS" already exists; SQL statement:
+ CREATE TABLE usuarios (
+     id_usuario INT AUTO_INCREMENT PRIMARY KEY,
+     nick VARCHAR(100) UNIQUE NOT NULL
+ ) [42101-232]
+2025-05-26 23:11:39.505941+02:00 jdbc[3]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Tabla "USUARIOS" ya existe
+Table "USUARIOS" already exists; SQL statement:
+ CREATE TABLE usuarios (
+     id_usuario INT AUTO_INCREMENT PRIMARY KEY,
+     nick VARCHAR(100) UNIQUE NOT NULL
+ ) [42101-232]
+2025-05-26 23:14:48.155158+02:00 jdbc[3]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Tabla "USUARIOS" ya existe
+Table "USUARIOS" already exists; SQL statement:
+ CREATE TABLE usuarios (
+     id_usuario INT AUTO_INCREMENT PRIMARY KEY,
+     nick VARCHAR(100) UNIQUE NOT NULL
+ ) [42101-232]
+2025-05-26 23:15:04.569249+02:00 jdbc[3]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Tabla "USUARIOS" ya existe
+Table "USUARIOS" already exists; SQL statement:
+ CREATE TABLE usuarios (
+     id_usuario INT AUTO_INCREMENT PRIMARY KEY,
+     nick VARCHAR(100) UNIQUE NOT NULL
+ ) [42101-232]
+2025-05-26 23:15:16.529305+02:00 jdbc[3]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Tabla "USUARIOS" ya existe
+Table "USUARIOS" already exists; SQL statement:
+ CREATE TABLE usuarios (
+     id_usuario INT AUTO_INCREMENT PRIMARY KEY,
+     nick VARCHAR(100) UNIQUE NOT NULL
+ ) [42101-232]
+2025-05-26 23:15:27.566045+02:00 jdbc[3]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Tabla "USUARIOS" ya existe
+Table "USUARIOS" already exists; SQL statement:
+ CREATE TABLE usuarios (
+     id_usuario INT AUTO_INCREMENT PRIMARY KEY,
+     nick VARCHAR(100) UNIQUE NOT NULL
+ ) [42101-232]
+2025-05-26 23:15:37.713495+02:00 jdbc[3]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Tabla "USUARIOS" ya existe
+Table "USUARIOS" already exists; SQL statement:
+ CREATE TABLE usuarios (
+     id_usuario INT AUTO_INCREMENT PRIMARY KEY,
+     nick VARCHAR(100) UNIQUE NOT NULL
+ ) [42101-232]
+2025-05-26 23:15:56.595808+02:00 jdbc[3]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Tabla "USUARIOS" ya existe
+Table "USUARIOS" already exists; SQL statement:
+ CREATE TABLE usuarios (
+     id_usuario INT AUTO_INCREMENT PRIMARY KEY,
+     nick VARCHAR(100) UNIQUE NOT NULL
+ ) [42101-232]
+2025-05-26 23:22:05.355860+02:00 jdbc[3]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Tabla "USUARIOS" ya existe
+Table "USUARIOS" already exists; SQL statement:
+ CREATE TABLE usuarios (
+     id_usuario INT AUTO_INCREMENT PRIMARY KEY,
+     nick VARCHAR(100) UNIQUE NOT NULL
+ ) [42101-232]
+2025-05-26 23:22:36.306172+02:00 jdbc[3]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Tabla "USUARIOS" ya existe
+Table "USUARIOS" already exists; SQL statement:
+ CREATE TABLE usuarios (
+     id_usuario INT AUTO_INCREMENT PRIMARY KEY,
+     nick VARCHAR(100) UNIQUE NOT NULL
+ ) [42101-232]
+2025-05-26 23:24:05.971806+02:00 jdbc[3]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Tabla "USUARIOS" ya existe
+Table "USUARIOS" already exists; SQL statement:
+ CREATE TABLE usuarios (
+     id_usuario INT AUTO_INCREMENT PRIMARY KEY,
+     nick VARCHAR(100) UNIQUE NOT NULL
+ ) [42101-232]
+2025-05-26 23:24:19.375261+02:00 jdbc[3]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Tabla "USUARIOS" ya existe
+Table "USUARIOS" already exists; SQL statement:
+ CREATE TABLE usuarios (
+     id_usuario INT AUTO_INCREMENT PRIMARY KEY,
+     nick VARCHAR(100) UNIQUE NOT NULL
+ ) [42101-232]
+2025-05-26 23:24:38.051232+02:00 jdbc[3]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Tabla "USUARIOS" ya existe
+Table "USUARIOS" already exists; SQL statement:
+ CREATE TABLE usuarios (
+     id_usuario INT AUTO_INCREMENT PRIMARY KEY,
+     nick VARCHAR(100) UNIQUE NOT NULL
+ ) [42101-232]
+2025-05-26 23:24:51.036529+02:00 jdbc[3]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Tabla "USUARIOS" ya existe
+Table "USUARIOS" already exists; SQL statement:
+ CREATE TABLE usuarios (
+     id_usuario INT AUTO_INCREMENT PRIMARY KEY,
+     nick VARCHAR(100) UNIQUE NOT NULL
+ ) [42101-232]
+2025-05-26 23:25:11.088818+02:00 jdbc[3]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Tabla "USUARIOS" ya existe
+Table "USUARIOS" already exists; SQL statement:
+ CREATE TABLE usuarios (
+     id_usuario INT AUTO_INCREMENT PRIMARY KEY,
+     nick VARCHAR(100) UNIQUE NOT NULL
+ ) [42101-232]
+2025-05-26 23:25:21.931111+02:00 jdbc[3]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Tabla "USUARIOS" ya existe
+Table "USUARIOS" already exists; SQL statement:
+ CREATE TABLE usuarios (
+     id_usuario INT AUTO_INCREMENT PRIMARY KEY,
+     nick VARCHAR(100) UNIQUE NOT NULL
+ ) [42101-232]
+2025-05-26 23:25:35.391428+02:00 jdbc[3]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Tabla "USUARIOS" ya existe
+Table "USUARIOS" already exists; SQL statement:
+ CREATE TABLE usuarios (
+     id_usuario INT AUTO_INCREMENT PRIMARY KEY,
+     nick VARCHAR(100) UNIQUE NOT NULL
+ ) [42101-232]
+2025-05-26 23:25:58.320450+02:00 jdbc[3]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Tabla "USUARIOS" ya existe
+Table "USUARIOS" already exists; SQL statement:
+ CREATE TABLE usuarios (
+     id_usuario INT AUTO_INCREMENT PRIMARY KEY,
+     nick VARCHAR(100) UNIQUE NOT NULL
+ ) [42101-232]
+2025-05-26 23:26:10.288937+02:00 jdbc[3]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Tabla "USUARIOS" ya existe
+Table "USUARIOS" already exists; SQL statement:
+ CREATE TABLE usuarios (
+     id_usuario INT AUTO_INCREMENT PRIMARY KEY,
+     nick VARCHAR(100) UNIQUE NOT NULL
+ ) [42101-232]
+2025-05-26 23:32:02.576358+02:00 jdbc[3]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Tabla "USUARIOS" ya existe
+Table "USUARIOS" already exists; SQL statement:
+ CREATE TABLE usuarios (
+     id_usuario INT AUTO_INCREMENT PRIMARY KEY,
+     nick VARCHAR(100) UNIQUE NOT NULL
+ ) [42101-232]
+2025-05-26 23:32:38.991537+02:00 jdbc[4]: exception
+org.h2.jdbc.JdbcSQLNonTransientException: No hay datos disponibles.
+No data is available [2000-232]
+2025-05-26 23:37:33.848246+02:00 jdbc[3]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Tabla "USUARIOS" ya existe
+Table "USUARIOS" already exists; SQL statement:
+ CREATE TABLE usuarios (
+     id_usuario INT AUTO_INCREMENT PRIMARY KEY,
+     nick VARCHAR(100) UNIQUE NOT NULL
+ ) [42101-232]
+2025-05-26 23:39:11.042261+02:00 jdbc[3]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Tabla "USUARIOS" ya existe
+Table "USUARIOS" already exists; SQL statement:
+ CREATE TABLE usuarios (
+     id_usuario INT AUTO_INCREMENT PRIMARY KEY,
+     nick VARCHAR(100) UNIQUE NOT NULL
+ ) [42101-232]
+2025-05-26 23:39:32.677285+02:00 jdbc[3]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Tabla "USUARIOS" ya existe
+Table "USUARIOS" already exists; SQL statement:
+ CREATE TABLE usuarios (
+     id_usuario INT AUTO_INCREMENT PRIMARY KEY,
+     nick VARCHAR(100) UNIQUE NOT NULL
+ ) [42101-232]
+2025-05-26 23:39:55.743262+02:00 jdbc[3]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Tabla "USUARIOS" ya existe
+Table "USUARIOS" already exists; SQL statement:
+ CREATE TABLE usuarios (
+     id_usuario INT AUTO_INCREMENT PRIMARY KEY,
+     nick VARCHAR(100) UNIQUE NOT NULL
+ ) [42101-232]
+2025-05-26 23:40:08.616762+02:00 jdbc[3]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Tabla "USUARIOS" ya existe
+Table "USUARIOS" already exists; SQL statement:
+ CREATE TABLE usuarios (
+     id_usuario INT AUTO_INCREMENT PRIMARY KEY,
+     nick VARCHAR(100) UNIQUE NOT NULL
+ ) [42101-232]
+2025-05-26 23:40:25.942214+02:00 jdbc[3]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Tabla "USUARIOS" ya existe
+Table "USUARIOS" already exists; SQL statement:
+ CREATE TABLE usuarios (
+     id_usuario INT AUTO_INCREMENT PRIMARY KEY,
+     nick VARCHAR(100) UNIQUE NOT NULL
+ ) [42101-232]
+2025-05-26 23:40:50.543567+02:00 jdbc[3]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Tabla "USUARIOS" ya existe
+Table "USUARIOS" already exists; SQL statement:
+ CREATE TABLE usuarios (
+     id_usuario INT AUTO_INCREMENT PRIMARY KEY,
+     nick VARCHAR(100) UNIQUE NOT NULL
+ ) [42101-232]
+2025-05-26 23:42:33.865652+02:00 jdbc[3]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Tabla "USUARIOS" ya existe
+Table "USUARIOS" already exists; SQL statement:
+ CREATE TABLE usuarios (
+     id_usuario INT AUTO_INCREMENT PRIMARY KEY,
+     nick VARCHAR(100) UNIQUE NOT NULL
+ ) [42101-232]
+2025-05-26 23:42:54.480183+02:00 jdbc[3]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Tabla "USUARIOS" ya existe
+Table "USUARIOS" already exists; SQL statement:
+ CREATE TABLE usuarios (
+     id_usuario INT AUTO_INCREMENT PRIMARY KEY,
+     nick VARCHAR(100) UNIQUE NOT NULL
+ ) [42101-232]
+2025-05-26 23:43:13.580570+02:00 jdbc[3]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Tabla "USUARIOS" ya existe
+Table "USUARIOS" already exists; SQL statement:
+ CREATE TABLE usuarios (
+     id_usuario INT AUTO_INCREMENT PRIMARY KEY,
+     nick VARCHAR(100) UNIQUE NOT NULL
+ ) [42101-232]
+2025-05-26 23:44:14.525349+02:00 jdbc[3]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Tabla "USUARIOS" ya existe
+Table "USUARIOS" already exists; SQL statement:
+ CREATE TABLE usuarios (
+     id_usuario INT AUTO_INCREMENT PRIMARY KEY,
+     nick VARCHAR(100) UNIQUE NOT NULL
+ ) [42101-232]
+2025-05-26 23:44:34.457368+02:00 jdbc[3]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Tabla "USUARIOS" ya existe
+Table "USUARIOS" already exists; SQL statement:
+ CREATE TABLE usuarios (
+     id_usuario INT AUTO_INCREMENT PRIMARY KEY,
+     nick VARCHAR(100) UNIQUE NOT NULL
+ ) [42101-232]
+2025-05-26 23:44:52.401924+02:00 jdbc[3]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Tabla "USUARIOS" ya existe
+Table "USUARIOS" already exists; SQL statement:
+ CREATE TABLE usuarios (
+     id_usuario INT AUTO_INCREMENT PRIMARY KEY,
+     nick VARCHAR(100) UNIQUE NOT NULL
+ ) [42101-232]
+2025-05-26 23:45:04.722305+02:00 jdbc[3]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Tabla "USUARIOS" ya existe
+Table "USUARIOS" already exists; SQL statement:
+ CREATE TABLE usuarios (
+     id_usuario INT AUTO_INCREMENT PRIMARY KEY,
+     nick VARCHAR(100) UNIQUE NOT NULL
+ ) [42101-232]
+2025-05-26 23:45:19.989504+02:00 jdbc[3]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Tabla "USUARIOS" ya existe
+Table "USUARIOS" already exists; SQL statement:
+ CREATE TABLE usuarios (
+     id_usuario INT AUTO_INCREMENT PRIMARY KEY,
+     nick VARCHAR(100) UNIQUE NOT NULL
+ ) [42101-232]
+2025-05-26 23:45:31.276321+02:00 jdbc[3]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Tabla "USUARIOS" ya existe
+Table "USUARIOS" already exists; SQL statement:
+ CREATE TABLE usuarios (
+     id_usuario INT AUTO_INCREMENT PRIMARY KEY,
+     nick VARCHAR(100) UNIQUE NOT NULL
+ ) [42101-232]
+2025-05-26 23:53:13.580431+02:00 jdbc[3]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Tabla "USUARIOS" ya existe
+Table "USUARIOS" already exists; SQL statement:
+ CREATE TABLE usuarios (
+     id_usuario INT AUTO_INCREMENT PRIMARY KEY,
+     nick VARCHAR(100) UNIQUE NOT NULL
+ ) [42101-232]
+2025-05-26 23:55:25.312496+02:00 jdbc[3]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Tabla "USUARIOS" ya existe
+Table "USUARIOS" already exists; SQL statement:
+ CREATE TABLE usuarios (
+     id_usuario INT AUTO_INCREMENT PRIMARY KEY,
+     nick VARCHAR(100) UNIQUE NOT NULL
+ ) [42101-232]
+2025-05-26 23:58:47.995435+02:00 jdbc[3]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Tabla "USUARIOS" ya existe
+Table "USUARIOS" already exists; SQL statement:
+ CREATE TABLE usuarios (
+     id_usuario INT AUTO_INCREMENT PRIMARY KEY,
+     nick VARCHAR(100) UNIQUE NOT NULL
+ ) [42101-232]
+2025-05-26 23:59:27.473283+02:00 jdbc[3]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Tabla "USUARIOS" ya existe
+Table "USUARIOS" already exists; SQL statement:
+ CREATE TABLE usuarios (
+     id_usuario INT AUTO_INCREMENT PRIMARY KEY,
+     nick VARCHAR(100) UNIQUE NOT NULL
+ ) [42101-232]
+2025-05-27 10:21:34.749974+02:00 jdbc[3]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Tabla "USUARIOS" ya existe
+Table "USUARIOS" already exists; SQL statement:
+ CREATE TABLE usuarios (
+     id_usuario INT AUTO_INCREMENT PRIMARY KEY,
+     nick VARCHAR(100) UNIQUE NOT NULL
+ ) [42101-232]
+2025-05-27 12:37:06.181713+02:00 jdbc[3]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Tabla "USUARIOS" ya existe
+Table "USUARIOS" already exists; SQL statement:
+ CREATE TABLE usuarios (
+     id_usuario INT AUTO_INCREMENT PRIMARY KEY,
+     nick VARCHAR(100) UNIQUE NOT NULL
+ ) [42101-232]
+2025-05-27 12:43:39.148932+02:00 jdbc[3]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Tabla "USUARIOS" ya existe
+Table "USUARIOS" already exists; SQL statement:
+ CREATE TABLE usuarios (
+     id_usuario INT AUTO_INCREMENT PRIMARY KEY,
+     nick VARCHAR(100) UNIQUE NOT NULL
+ ) [42101-232]
+2025-05-27 12:44:43.288638+02:00 jdbc[4]: exception
+org.h2.jdbc.JdbcSQLNonTransientException: No hay datos disponibles.
+No data is available [2000-232]
+2025-05-27 12:48:03.833411+02:00 jdbc[3]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Tabla "USUARIOS" ya existe
+Table "USUARIOS" already exists; SQL statement:
+ CREATE TABLE usuarios (
+     id_usuario INT AUTO_INCREMENT PRIMARY KEY,
+     nick VARCHAR(100) UNIQUE NOT NULL
+ ) [42101-232]
+2025-05-27 12:48:11.809944+02:00 jdbc[4]: exception
+org.h2.jdbc.JdbcSQLNonTransientException: No hay datos disponibles.
+No data is available [2000-232]
+2025-05-27 12:48:47.000371+02:00 jdbc[3]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Tabla "USUARIOS" ya existe
+Table "USUARIOS" already exists; SQL statement:
+ CREATE TABLE usuarios (
+     id_usuario INT AUTO_INCREMENT PRIMARY KEY,
+     nick VARCHAR(100) UNIQUE NOT NULL
+ ) [42101-232]
+2025-05-27 12:49:40.702739+02:00 jdbc[3]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Tabla "USUARIOS" ya existe
+Table "USUARIOS" already exists; SQL statement:
+ CREATE TABLE usuarios (
+     id_usuario INT AUTO_INCREMENT PRIMARY KEY,
+     nick VARCHAR(100) UNIQUE NOT NULL
+ ) [42101-232]
+2025-05-27 16:48:08.142237+02:00 jdbc[3]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Tabla "USUARIOS" ya existe
+Table "USUARIOS" already exists; SQL statement:
+ CREATE TABLE usuarios (
+     id_usuario INT AUTO_INCREMENT PRIMARY KEY,
+     nick VARCHAR(100) UNIQUE NOT NULL
+ ) [42101-232]
+2025-05-27 16:50:04.515962+02:00 jdbc[3]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Tabla "USUARIOS" ya existe
+Table "USUARIOS" already exists; SQL statement:
+ CREATE TABLE usuarios (
+     id_usuario INT AUTO_INCREMENT PRIMARY KEY,
+     nick VARCHAR(100) UNIQUE NOT NULL
+ ) [42101-232]
+2025-05-27 16:53:03.090229+02:00 jdbc[3]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Tabla "USUARIOS" ya existe
+Table "USUARIOS" already exists; SQL statement:
+ CREATE TABLE usuarios (
+     id_usuario INT AUTO_INCREMENT PRIMARY KEY,
+     nick VARCHAR(100) UNIQUE NOT NULL
+ ) [42101-232]
+2025-05-27 16:53:54.957723+02:00 jdbc[3]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Tabla "USUARIOS" ya existe
+Table "USUARIOS" already exists; SQL statement:
+ CREATE TABLE usuarios (
+     id_usuario INT AUTO_INCREMENT PRIMARY KEY,
+     nick VARCHAR(100) UNIQUE NOT NULL
+ ) [42101-232]
+2025-05-27 16:55:05.593082+02:00 jdbc[3]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Tabla "USUARIOS" ya existe
+Table "USUARIOS" already exists; SQL statement:
+ CREATE TABLE usuarios (
+     id_usuario INT AUTO_INCREMENT PRIMARY KEY,
+     nick VARCHAR(100) UNIQUE NOT NULL
+ ) [42101-232]
+2025-05-28 09:20:06.411420+02:00 jdbc[3]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Tabla "USUARIOS" ya existe
+Table "USUARIOS" already exists; SQL statement:
+ CREATE TABLE usuarios (
+     id_usuario INT AUTO_INCREMENT PRIMARY KEY,
+     nick VARCHAR(100) UNIQUE NOT NULL
+ ) [42101-232]
+2025-05-28 09:20:43.311909+02:00 jdbc[3]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Tabla "USUARIOS" ya existe
+Table "USUARIOS" already exists; SQL statement:
+ CREATE TABLE usuarios (
+     id_usuario INT AUTO_INCREMENT PRIMARY KEY,
+     nick VARCHAR(100) UNIQUE NOT NULL
+ ) [42101-232]
+2025-05-28 09:20:54.394038+02:00 jdbc[4]: exception
+org.h2.jdbc.JdbcSQLNonTransientException: No hay datos disponibles.
+No data is available [2000-232]
+2025-05-28 09:22:20.506049+02:00 jdbc[3]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Tabla "USUARIOS" ya existe
+Table "USUARIOS" already exists; SQL statement:
+ CREATE TABLE usuarios (
+     id_usuario INT AUTO_INCREMENT PRIMARY KEY,
+     nick VARCHAR(100) UNIQUE NOT NULL
+ ) [42101-232]
+2025-05-28 09:22:57.772844+02:00 jdbc[3]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Tabla "USUARIOS" ya existe
+Table "USUARIOS" already exists; SQL statement:
+ CREATE TABLE usuarios (
+     id_usuario INT AUTO_INCREMENT PRIMARY KEY,
+     nick VARCHAR(100) UNIQUE NOT NULL
+ ) [42101-232]
+2025-05-28 09:23:38.897862+02:00 jdbc[3]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Tabla "USUARIOS" ya existe
+Table "USUARIOS" already exists; SQL statement:
+ CREATE TABLE usuarios (
+     id_usuario INT AUTO_INCREMENT PRIMARY KEY,
+     nick VARCHAR(100) UNIQUE NOT NULL
+ ) [42101-232]
+2025-05-28 09:23:52.826983+02:00 jdbc[3]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Tabla "USUARIOS" ya existe
+Table "USUARIOS" already exists; SQL statement:
+ CREATE TABLE usuarios (
+     id_usuario INT AUTO_INCREMENT PRIMARY KEY,
+     nick VARCHAR(100) UNIQUE NOT NULL
+ ) [42101-232]
+2025-05-28 09:23:57.288066+02:00 jdbc[4]: exception
+org.h2.jdbc.JdbcSQLNonTransientException: No hay datos disponibles.
+No data is available [2000-232]
+2025-05-28 09:24:15.421046+02:00 jdbc[3]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Tabla "USUARIOS" ya existe
+Table "USUARIOS" already exists; SQL statement:
+ CREATE TABLE usuarios (
+     id_usuario INT AUTO_INCREMENT PRIMARY KEY,
+     nick VARCHAR(100) UNIQUE NOT NULL
+ ) [42101-232]
+2025-05-28 09:24:24.893673+02:00 jdbc[3]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Tabla "USUARIOS" ya existe
+Table "USUARIOS" already exists; SQL statement:
+ CREATE TABLE usuarios (
+     id_usuario INT AUTO_INCREMENT PRIMARY KEY,
+     nick VARCHAR(100) UNIQUE NOT NULL
+ ) [42101-232]
+2025-05-28 09:35:41.982610+02:00 jdbc[3]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Tabla "USUARIOS" ya existe
+Table "USUARIOS" already exists; SQL statement:
+ CREATE TABLE usuarios (
+     id_usuario INT AUTO_INCREMENT PRIMARY KEY,
+     nick VARCHAR(100) UNIQUE NOT NULL
+ ) [42101-232]
+2025-05-28 09:36:05.166814+02:00 jdbc[3]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Tabla "USUARIOS" ya existe
+Table "USUARIOS" already exists; SQL statement:
+ CREATE TABLE usuarios (
+     id_usuario INT AUTO_INCREMENT PRIMARY KEY,
+     nick VARCHAR(100) UNIQUE NOT NULL
+ ) [42101-232]
+2025-05-28 09:36:21.991399+02:00 jdbc[3]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Tabla "USUARIOS" ya existe
+Table "USUARIOS" already exists; SQL statement:
+ CREATE TABLE usuarios (
+     id_usuario INT AUTO_INCREMENT PRIMARY KEY,
+     nick VARCHAR(100) UNIQUE NOT NULL
+ ) [42101-232]
+2025-05-28 09:36:46.753646+02:00 jdbc[3]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Tabla "USUARIOS" ya existe
+Table "USUARIOS" already exists; SQL statement:
+ CREATE TABLE usuarios (
+     id_usuario INT AUTO_INCREMENT PRIMARY KEY,
+     nick VARCHAR(100) UNIQUE NOT NULL
+ ) [42101-232]
+2025-05-28 09:39:21.775931+02:00 jdbc[3]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Tabla "USUARIOS" ya existe
+Table "USUARIOS" already exists; SQL statement:
+ CREATE TABLE usuarios (
+     id_usuario INT AUTO_INCREMENT PRIMARY KEY,
+     nick VARCHAR(100) UNIQUE NOT NULL
+ ) [42101-232]
+2025-05-28 09:39:41.664888+02:00 jdbc[3]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Tabla "USUARIOS" ya existe
+Table "USUARIOS" already exists; SQL statement:
+ CREATE TABLE usuarios (
+     id_usuario INT AUTO_INCREMENT PRIMARY KEY,
+     nick VARCHAR(100) UNIQUE NOT NULL
+ ) [42101-232]
+2025-05-28 09:40:21.582532+02:00 jdbc[3]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Tabla "USUARIOS" ya existe
+Table "USUARIOS" already exists; SQL statement:
+ CREATE TABLE usuarios (
+     id_usuario INT AUTO_INCREMENT PRIMARY KEY,
+     nick VARCHAR(100) UNIQUE NOT NULL
+ ) [42101-232]
+2025-05-28 09:40:34.846336+02:00 jdbc[3]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Tabla "USUARIOS" ya existe
+Table "USUARIOS" already exists; SQL statement:
+ CREATE TABLE usuarios (
+     id_usuario INT AUTO_INCREMENT PRIMARY KEY,
+     nick VARCHAR(100) UNIQUE NOT NULL
+ ) [42101-232]
+2025-05-28 09:40:49.899421+02:00 jdbc[3]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Tabla "USUARIOS" ya existe
+Table "USUARIOS" already exists; SQL statement:
+ CREATE TABLE usuarios (
+     id_usuario INT AUTO_INCREMENT PRIMARY KEY,
+     nick VARCHAR(100) UNIQUE NOT NULL
+ ) [42101-232]
+2025-05-28 09:41:50.185988+02:00 jdbc[3]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Tabla "USUARIOS" ya existe
+Table "USUARIOS" already exists; SQL statement:
+ CREATE TABLE usuarios (
+     id_usuario INT AUTO_INCREMENT PRIMARY KEY,
+     nick VARCHAR(100) UNIQUE NOT NULL
+ ) [42101-232]
+2025-05-28 09:42:15.976759+02:00 jdbc[3]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Tabla "USUARIOS" ya existe
+Table "USUARIOS" already exists; SQL statement:
+ CREATE TABLE usuarios (
+     id_usuario INT AUTO_INCREMENT PRIMARY KEY,
+     nick VARCHAR(100) UNIQUE NOT NULL
+ ) [42101-232]
+2025-05-28 09:42:26.162295+02:00 jdbc[3]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Error de Sintaxis en sentencia SQL "DELETE [*]* from Partida_Guardada WHERE id_partida = ?"; se esperaba "identifier"
+Syntax error in SQL statement "DELETE [*]* from Partida_Guardada WHERE id_partida = ?"; expected "identifier"; SQL statement:
+DELETE * from Partida_Guardada WHERE id_partida = ? [42001-232]
+2025-05-28 09:42:57.885813+02:00 jdbc[3]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Tabla "USUARIOS" ya existe
+Table "USUARIOS" already exists; SQL statement:
+ CREATE TABLE usuarios (
+     id_usuario INT AUTO_INCREMENT PRIMARY KEY,
+     nick VARCHAR(100) UNIQUE NOT NULL
+ ) [42101-232]
+2025-05-28 09:43:08.905193+02:00 jdbc[3]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Error de Sintaxis en sentencia SQL "DELETE [*]* from Partida_Guardada WHERE id_partida = ?"; se esperaba "identifier"
+Syntax error in SQL statement "DELETE [*]* from Partida_Guardada WHERE id_partida = ?"; expected "identifier"; SQL statement:
+DELETE * from Partida_Guardada WHERE id_partida = ? [42001-232]
+2025-05-28 09:44:06.830200+02:00 jdbc[3]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Tabla "USUARIOS" ya existe
+Table "USUARIOS" already exists; SQL statement:
+ CREATE TABLE usuarios (
+     id_usuario INT AUTO_INCREMENT PRIMARY KEY,
+     nick VARCHAR(100) UNIQUE NOT NULL
+ ) [42101-232]
+2025-05-28 09:44:21.310452+02:00 jdbc[3]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Tabla "USUARIOS" ya existe
+Table "USUARIOS" already exists; SQL statement:
+ CREATE TABLE usuarios (
+     id_usuario INT AUTO_INCREMENT PRIMARY KEY,
+     nick VARCHAR(100) UNIQUE NOT NULL
+ ) [42101-232]
+2025-05-28 09:45:12.667516+02:00 jdbc[3]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Tabla "USUARIOS" ya existe
+Table "USUARIOS" already exists; SQL statement:
+ CREATE TABLE usuarios (
+     id_usuario INT AUTO_INCREMENT PRIMARY KEY,
+     nick VARCHAR(100) UNIQUE NOT NULL
+ ) [42101-232]
+2025-05-28 09:45:50.933580+02:00 jdbc[3]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Tabla "USUARIOS" ya existe
+Table "USUARIOS" already exists; SQL statement:
+ CREATE TABLE usuarios (
+     id_usuario INT AUTO_INCREMENT PRIMARY KEY,
+     nick VARCHAR(100) UNIQUE NOT NULL
+ ) [42101-232]
+2025-05-28 09:46:09.802752+02:00 jdbc[3]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Tabla "USUARIOS" ya existe
+Table "USUARIOS" already exists; SQL statement:
+ CREATE TABLE usuarios (
+     id_usuario INT AUTO_INCREMENT PRIMARY KEY,
+     nick VARCHAR(100) UNIQUE NOT NULL
+ ) [42101-232]
+2025-05-28 09:46:26.226267+02:00 jdbc[3]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Tabla "USUARIOS" ya existe
+Table "USUARIOS" already exists; SQL statement:
+ CREATE TABLE usuarios (
+     id_usuario INT AUTO_INCREMENT PRIMARY KEY,
+     nick VARCHAR(100) UNIQUE NOT NULL
+ ) [42101-232]
+2025-05-28 09:46:40.997143+02:00 jdbc[3]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Tabla "USUARIOS" ya existe
+Table "USUARIOS" already exists; SQL statement:
+ CREATE TABLE usuarios (
+     id_usuario INT AUTO_INCREMENT PRIMARY KEY,
+     nick VARCHAR(100) UNIQUE NOT NULL
+ ) [42101-232]
+2025-05-28 09:47:23.885058+02:00 jdbc[3]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Tabla "USUARIOS" ya existe
+Table "USUARIOS" already exists; SQL statement:
+ CREATE TABLE usuarios (
+     id_usuario INT AUTO_INCREMENT PRIMARY KEY,
+     nick VARCHAR(100) UNIQUE NOT NULL
+ ) [42101-232]
+2025-05-28 09:47:47.611927+02:00 jdbc[3]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Tabla "USUARIOS" ya existe
+Table "USUARIOS" already exists; SQL statement:
+ CREATE TABLE usuarios (
+     id_usuario INT AUTO_INCREMENT PRIMARY KEY,
+     nick VARCHAR(100) UNIQUE NOT NULL
+ ) [42101-232]
+2025-05-28 09:50:37.432708+02:00 jdbc[3]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Tabla "USUARIOS" ya existe
+Table "USUARIOS" already exists; SQL statement:
+ CREATE TABLE usuarios (
+     id_usuario INT AUTO_INCREMENT PRIMARY KEY,
+     nick VARCHAR(100) UNIQUE NOT NULL
+ ) [42101-232]
+2025-05-29 10:26:29.699226+02:00 jdbc[3]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Tabla "USUARIOS" ya existe
+Table "USUARIOS" already exists; SQL statement:
+ CREATE TABLE usuarios (
+     id_usuario INT AUTO_INCREMENT PRIMARY KEY,
+     nick VARCHAR(100) UNIQUE NOT NULL
+ ) [42101-232]
+2025-05-29 13:08:28.450394+02:00 jdbc[3]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Tabla "USUARIOS" ya existe
+Table "USUARIOS" already exists; SQL statement:
+ CREATE TABLE usuarios (
+     id_usuario INT AUTO_INCREMENT PRIMARY KEY,
+     nick VARCHAR(100) UNIQUE NOT NULL
+ ) [42101-232]
